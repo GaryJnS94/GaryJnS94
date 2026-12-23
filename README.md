@@ -1,29 +1,36 @@
-### Salut, je suis Gary Johnson 👋
+### Salut, je suis Gary Johnson
 
-Développeur Angular en prestation chez Crédit Agricole Technologies & Services, où j'interviens sur plusieurs projets du SI bancaire. Je monte en compétences sur Java / Spring Boot avec un projet personnel, RestoForge.
+Développeur Full Stack (**Angular**, **TypeScript**, **Node.js** et **Java / Spring Boot**), actuellement en mission chez **Crédit Agricole Technologies & Services** sur des applications du SI bancaire (authentification forte eIDAS 2 / Wallet EUDI, BFF Node.js, parcours identifiant client, supervision des signatures).
 
-Avant le développement, j'ai géré ma propre entreprise de restauration pendant trois ans. J'en garde le réflexe de partir du besoin métier avant d'écrire du code.
+Avant le développement, j’ai géré ma propre entreprise de restauration pendant trois ans. J’en garde le réflexe de partir du besoin métier avant d’écrire du code.
 
-📍 Montpellier
+Montpellier, France
 
 ---
 
-#### Ce que j'utilise
+#### Stack & outils
 
-- **Front-end** : Angular (signals), NgRx SignalStore, TypeScript, Web Components
-- **Back-end** : Java / Spring Boot, Node.js, PostgreSQL
-- **Outils** : Git, GitLab CI/CD, Docker, Kubernetes, Vitest, FIGMA
-- **Méthodes** : Scrum, Jira, Linear, Doc
+- **Front-end** : Angular 21–22 (signals), TypeScript, Web Components, Next.js
+- **Back-end** : Java / Spring Boot, Node.js (BFF), PostgreSQL
+- **IA & Automatisation** : Serveurs MCP, RAG, Claude Code, GitHub Copilot
+- **Tests & DevOps** : Vitest, Git, GitLab CI/CD, Docker, Kubernetes, Vercel
+- **Méthodes** : Agile Scrum, Jira, Linear, Figma, documentation technique
 
-#### Projet en cours
+---
 
-**[RestoForge](https://github.com/GaryJnS94/restoforge)** : suite d'applications SaaS B2B pour la gestion des approvisionnements en restauration.
-API Spring Boot / PostgreSQL en cours ; application web Angular et mobile React Native à venir, sur une bibliothèque de web components commune. Architecture documentée (ADR, Docusaurus).
+#### Projets
 
-> Mon travail en entreprise se trouve sur des dépôts internes et privés. RestoForge est mon projet public de référence.
+- **[RestoForge](https://github.com/GaryJnS94/restoforge)** — Suite SaaS B2B pour la gestion des approvisionnements en restauration. API Spring Boot / PostgreSQL en cours, front web Angular et mobile React Native à venir sur une bibliothèque de web components commune. Architecture documentée (ADR, Docusaurus).
+- **Cortana** *(en cours)* — Assistant personnel IA (Angular / Spring Boot) orchestrant des agents avec mémoire sémantique, serveur MCP et interface vocale.
+- **Freelance** — Développement de sites et d’applications web sur mesure, notamment **AYORA Pilates Studio** (Next.js, Sanity CMS, réservation bsport, Vercel).
+
+> Mon travail en entreprise se trouve sur des dépôts internes privés. **RestoForge** est mon dépôt public de référence.
+
+---
 
 #### Me contacter
 
 - **LinkedIn** : [linkedin.com/in/gary-jsn](https://www.linkedin.com/in/gary-jsn)
-- **Mail** : contact.johnsongary@gmail.com
+- **Malt** : [malt.fr/profile/garyjohnson2](https://www.malt.fr/profile/garyjohnson2)
 - **GitLab** : [gitlab.com/GaryJns94](https://gitlab.com/GaryJns94)
+- **Mail** : contact.johnsongary@gmail.com
